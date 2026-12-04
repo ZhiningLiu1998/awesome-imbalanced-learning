@@ -322,6 +322,7 @@
   - GraphENS: Neighbor-Aware Ego Network Synthesis for Class-Imbalanced Node Classification (ICLR 2022) [[**Paper**](https://openreview.net/pdf?id=MXEl7i-iru)][[**Code**](https://github.com/JoonHyung-Park/GraphENS)]
   - LTE4G: Long-Tail Experts for Graph Neural Networks (CIKM 2022) [[**Paper**](https://arxiv.org/pdf/2208.10205.pdf)][[**Code**](https://github.com/SukwonYun/LTE4G)]
   - Semi-Supervised Graph Imbalanced Regression (KDD 2023) [[**Paper**](https://arxiv.org/abs/2305.12087)] [[**Code**](https://github.com/liugangcode/SGIR)]
+  - Positive-Unlabeled Learning with Adversarial Data Augmentation for Knowledge Graph Completion (IJCAI 2022) [[**Paper**](https://ijcai.org/proceedings/2022/0312.pdf)]
 
 #### 难例挖掘 | *Hard example mining*
 <!-- - **Hard example mining** -->
@@ -351,6 +352,8 @@
   - AutoBalance: Optimized Loss Functions for Imbalanced Data (NeurIPS 2021) [[**Paper**](https://openreview.net/pdf?id=ebQXflQre5a)]
 
   - Label-Imbalanced and Group-Sensitive Classification under Overparameterization (NeurIPS 2021) [[**Paper**](https://proceedings.neurips.cc//paper/2021/file/9dfcf16f0adbc5e2a55ef02db36bac7f-Paper.pdf)][[**Code**](https://github.com/orparask/VS-Loss)]
+
+  - AUCSeg: AUC-oriented Pixel-level Long-tail Semantic Segmentation (NeurIPS 2024) [[**Paper**](https://proceedings.neurips.cc/paper_files/paper/2024/hash/e574db41163e700545ff4114f96b3d7a-Abstract-Conference.html)][[**Code**](https://github.com/boyuh/AUCSeg)]
 
 #### 元学习 | *Meta-learning*
 <!-- - **Meta-learning** -->
